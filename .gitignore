@@ -1,0 +1,8 @@
+# Ignore credentials and secrets
+config/credentials.php
+config/chatbot_config.php
+
+# Ignore logs
+otp_errors.log
+otp_log.txt
+otp_sms_log.txt

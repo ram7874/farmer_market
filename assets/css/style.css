@@ -1,0 +1,490 @@
+/* Custom Styles for Farmers Market */
+
+/* CSS Variables for consistent theming across the site */
+/* These can be easily changed here to update the entire theme */
+:root {
+    --primary-color: #198754; /* Green color for primary elements like buttons and links */
+    --secondary-color: #6c757d; /* Gray for secondary elements */
+    --light-color: #f8f9fa; /* Light background color */
+    --dark-color: #212529; /* Dark text color */
+    --success-color: #28a745; /* Green for success states */
+    --warning-color: #ffc107; /* Yellow for warnings */
+    --danger-color: #dc3545; /* Red for errors */
+}
+
+/* Base body styles for overall page appearance */
+/* Sets font, line height, text color, and background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font stack */
+    line-height: 1.6; /* Improved readability */
+    color: var(--dark-color); /* Dark text on light background */
+    background-color: #ffffff; /* White background for clean look */
+}
+
+/* Navigation Styles */
+/* Adds subtle shadow to the navbar for depth */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+/* Styles for the brand/logo in the navbar */
+/* Makes it bold and slightly larger for prominence */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Hero Section Styles */
+/* Full-width section with video background and overlay for text readability */
+.hero-section {
+    /* Video background implementation */
+    color: white; /* White text for contrast on dark overlay */
+    padding: 80px 0; /* Vertical padding for spacing */
+    margin-bottom: 50px; /* Space below the hero section */
+    position: relative; /* For positioning child elements */
+    overflow: hidden; /* Hide overflowing content */
+}
+
+/* Subtle pattern overlay for texture */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+    background-size: 50px 50px; /* Size of the pattern */
+    z-index: 1; /* Above video, below overlay */
+}
+
+/* Video background element - covers the entire hero section */
+.hero-video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Maintain aspect ratio, cover entire area */
+    z-index: 0; /* Behind everything */
+}
+
+/* Semi-transparent overlay to ensure content readability over video */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(25, 135, 84, 0.3); /* Green overlay with reduced opacity for better video visibility */
+    z-index: 1; /* Above video, below content */
+}
+
+/* Ensure content stays above video and overlays */
+.hero-section .container {
+    position: relative;
+    z-index: 2; /* Above overlays */
+}
+
+/* Main heading in hero section - large and bold */
+.hero-section h1 {
+    font-size: 3.5rem; /* Large font size */
+    margin-bottom: 1rem; /* Space below */
+    font-weight: 700; /* Bold */
+}
+
+/* Paragraph text in hero section */
+.hero-section p {
+    font-size: 1.2rem; /* Slightly larger for readability */
+    margin-bottom: 2rem; /* Space below */
+    opacity: 0.9; /* Slight transparency for subtle effect */
+}
+
+/* Feature Boxes Styles */
+/* Highlighted boxes for key features, with hover lift effect */
+.feature-box {
+    padding: 30px; /* Internal spacing */
+    border-radius: 15px; /* Rounded corners */
+    background: white; /* White background for contrast */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Subtle shadow */
+    margin-bottom: 20px; /* Space between boxes */
+    transition: all 0.3s ease; /* Smooth transitions */
+    border: 1px solid #e9ecef; /* Light border */
+}
+
+.feature-box:hover {
+    transform: translateY(-5px); /* Lift on hover */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15); /* Deeper shadow on hover */
+}
+
+.feature-box h3 {
+    color: var(--primary-color); /* Primary color for headings */
+    margin-bottom: 15px; /* Space below heading */
+}
+
+/* Cards Styles */
+/* General card styling with shadows and hover effects for product/feature displays */
+.card {
+    border: none; /* Remove default border */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Subtle shadow */
+    transition: all 0.3s ease; /* Smooth transitions */
+    border-radius: 15px; /* Rounded corners */
+    overflow: hidden; /* Hide overflowing content */
+}
+
+.card:hover {
+    transform: translateY(-3px); /* Slight lift on hover */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15); /* Deeper shadow on hover */
+}
+
+.card-header {
+    background-color: var(--primary-color); /* Primary color background */
+    color: white; /* White text */
+    border: none; /* Remove border */
+}
+
+.card-img-top {
+    height: 200px; /* Fixed height for consistency */
+    object-fit: cover; /* Maintain aspect ratio, cover area */
+    transition: transform 0.3s ease; /* Smooth scale transition */
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05); /* Zoom image on card hover */
+}
+
+/* Buttons Styles */
+/* Rounded buttons with hover effects for calls to action */
+.btn {
+    border-radius: 25px; /* Fully rounded corners */
+    padding: 10px 25px; /* Comfortable padding */
+    font-weight: 600; /* Semi-bold text */
+    transition: all 0.3s ease; /* Smooth transitions */
+}
+
+/* Primary success buttons - green theme */
+.btn-success {
+    background-color: var(--primary-color); /* Primary green background */
+    border-color: var(--primary-color); /* Matching border */
+}
+
+.btn-success:hover {
+    background-color: #157347; /* Darker green on hover */
+    border-color: #157347; /* Matching darker border */
+    transform: translateY(-2px); /* Slight lift on hover */
+}
+
+/* Outlined success buttons - transparent with green border */
+.btn-outline-success {
+    color: var(--primary-color); /* Green text */
+    border-color: var(--primary-color); /* Green border */
+}
+
+.btn-outline-success:hover {
+    background-color: var(--primary-color); /* Fill with green on hover */
+    border-color: var(--primary-color); /* Keep border */
+}
+
+/* Forms Styles */
+/* Rounded input fields with focus highlighting for better UX */
+.form-control {
+    border-radius: 10px; /* Soft rounded corners */
+    border: 1px solid #ced4da; /* Light gray border */
+    transition: all 0.3s ease; /* Smooth transitions */
+}
+
+.form-control:focus {
+    border-color: var(--primary-color); /* Green border on focus */
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25); /* Green glow */
+}
+
+.form-label {
+    font-weight: 600; /* Semi-bold labels */
+    color: var(--dark-color); /* Dark text for labels */
+}
+
+/* Tables Styles */
+/* Rounded tables with green headers and hover effects for data display */
+.table {
+    border-radius: 10px; /* Rounded corners */
+    overflow: hidden; /* Hide overflow for rounded corners */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+.table thead th {
+    background-color: var(--primary-color); /* Green header background */
+    color: white; /* White text */
+    border: none; /* Remove borders */
+    font-weight: 600; /* Semi-bold */
+}
+
+.table tbody tr:hover {
+    background-color: rgba(25, 135, 84, 0.1); /* Light green hover */
+}
+
+/* Alerts Styles */
+/* Color-coded alert boxes with left borders for different message types */
+.alert {
+    border-radius: 10px; /* Rounded corners */
+    border: none; /* Remove default border */
+    font-weight: 500; /* Medium font weight */
+}
+
+.alert-success {
+    background-color: #d4edda; /* Light green background */
+    color: #155724; /* Dark green text */
+    border-left: 4px solid var(--success-color); /* Green left border */
+}
+
+.alert-danger {
+    background-color: #f8d7da; /* Light red background */
+    color: #721c24; /* Dark red text */
+    border-left: 4px solid var(--danger-color); /* Red left border */
+}
+
+.alert-warning {
+    background-color: #fff3cd; /* Light yellow background */
+    color: #856404; /* Dark yellow text */
+    border-left: 4px solid var(--warning-color); /* Yellow left border */
+}
+
+/* Footer Styles */
+/* Gradient background footer with white text for site information */
+footer {
+    background: linear-gradient(135deg, var(--dark-color), #343a40); /* Diagonal gradient from dark to darker */
+    color: white; /* White text for contrast */
+    margin-top: 50px; /* Space above footer */
+    padding: 40px 0; /* Vertical padding */
+}
+
+footer h5 {
+    color: var(--light-color); /* Light color for headings */
+    margin-bottom: 15px; /* Space below headings */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .feature-box {
+        padding: 20px;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .btn {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #157347;
+}
+
+/* Utility Classes */
+.text-success {
+    color: var(--success-color) !important;
+}
+
+.bg-success {
+    background-color: var(--success-color) !important;
+}
+
+.border-success {
+    border-color: var(--success-color) !important;
+}
+
+.shadow-success {
+    box-shadow: 0 0.5rem 1rem rgba(25, 135, 84, 0.15) !important;
+}
+
+/* Page Transitions */
+.page-transition {
+    transition: all 0.3s ease;
+}
+
+/* Hover Effects */
+.hover-shadow:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+/* Focus Styles */
+.btn:focus,
+.form-control:focus,
+.form-select:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+}
+
+/* Custom Badges */
+.badge {
+    padding: 0.5em 0.75em;
+    font-size: 0.75em;
+    font-weight: 600;
+}
+
+.badge-success {
+    background-color: var(--success-color);
+}
+
+.badge-warning {
+    background-color: var(--warning-color);
+}
+
+.badge-danger {
+    background-color: var(--danger-color);
+}
+
+/* New Styles for Enhanced Homepage */
+.stat-box {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.stat-box h3 {
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.stat-box p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* Featured Products Styles */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-title {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Testimonial Cards */
+.testimonial-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Newsletter Form */
+.newsletter-form .form-control {
+    border-radius: 25px 0 0 25px;
+    border-right: none;
+}
+
+.newsletter-form .btn {
+    border-radius: 0 25px 25px 0;
+}
+
+/* Responsive adjustments for new sections */
+@media (max-width: 768px) {
+    .stat-box {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .stat-box h3 {
+        font-size: 2rem;
+    }
+    
+    .newsletter-form .form-control,
+    .newsletter-form .btn {
+        border-radius: 25px;
+        margin-bottom: 10px;
+    }
+}
+
+/* Animation for stats */
+@keyframes countUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.stat-box {
+    animation: countUp 0.6s ease-out;
+}
+
+/* Section spacing */
+section {
+    padding: 60px 0;
+}
+
+section.bg-light {
+    background-color: #f8f9fa !important;
+}

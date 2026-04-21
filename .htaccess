@@ -1,0 +1,10 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# Rewrite base
+RewriteBase /
+
+# Redirect to index.php for all requests
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L]

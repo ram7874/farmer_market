@@ -1,0 +1,4 @@
+{
+    "codeiumEnterprise.portalUrl": "https://www.windsurf.com/profile?response_type=token&client_id=3GUryQ7ldAeKEuD2obYnppsnmj58eP5u&redirect_uri=vscode://Codeium.codeium&state=ae45e4c8-3313-4b6d-a2da-26cb98da82b0&scope=openid+profile+email&prompt=login&redirect_parameters_type=fragment",
+    "liveServer.settings.port": 5501
+}

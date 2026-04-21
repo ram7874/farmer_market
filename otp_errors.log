@@ -1,0 +1,160 @@
+[24-Feb-2026 12:10:45 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramgupta7874@gmail.com
+    [type] => email
+)
+
+[24-Feb-2026 12:10:45 Europe/Berlin] Rate limiting error: Table 'farmers_market.password_reset_otp' doesn't exist
+[24-Feb-2026 12:14:31 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramgupta7874@gmail.com
+    [type] => email
+)
+
+[24-Feb-2026 12:14:31 Europe/Berlin] Rate limiting error: Table 'farmers_market.password_reset_otp' doesn't exist
+[24-Feb-2026 12:16:56 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramgupta7874@gmail.com
+    [type] => email
+)
+
+[24-Feb-2026 12:16:56 Europe/Berlin] OTP generated successfully for user: 8, OTP: 828923
+[25-Feb-2026 10:58:34 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => rajesh@gmail.com
+    [type] => email
+)
+
+[25-Feb-2026 10:58:34 Europe/Berlin] OTP generated successfully for user: 16, OTP: 629079
+[25-Feb-2026 11:04:17 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramesh@farmersmarket.com
+    [type] => email
+)
+
+[25-Feb-2026 11:04:17 Europe/Berlin] OTP generated successfully for user: 1, OTP: 741601
+[07-Mar-2026 17:04:19 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => 7878787878
+    [type] => sms
+)
+
+[07-Mar-2026 17:04:41 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => 7878787878
+    [type] => sms
+)
+
+[07-Mar-2026 17:05:02 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => more@gmail.com
+    [type] => email
+)
+
+[07-Mar-2026 17:05:02 Europe/Berlin] OTP generated successfully for user: 5, OTP: 558102
+[09-Mar-2026 11:31:36 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => 9876543210
+    [type] => sms
+)
+
+[09-Mar-2026 11:31:47 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => 9876543210
+    [type] => sms
+)
+
+[10-Mar-2026 13:29:10 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => more@gmail.com
+    [type] => email
+)
+
+[10-Mar-2026 13:29:10 Europe/Berlin] OTP generated successfully for user: 5, OTP: 808778
+[28-Mar-2026 12:02:28 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => more@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 12:02:28 Europe/Berlin] OTP generated successfully for user: 5, OTP: 829640
+[28-Mar-2026 12:40:19 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramgupta7874@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 12:40:19 Europe/Berlin] OTP generated successfully for user: 8, OTP: 145047
+[28-Mar-2026 12:40:19 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in C:\xampp\htdocs\farmers_market\send_otp.php:206
+Stack trace:
+#0 C:\xampp\htdocs\farmers_market\send_otp.php(163): sendOTPEmail('ramgupta7874@gm...', 'Gupta Ram', '145047')
+#1 {main}
+  thrown in C:\xampp\htdocs\farmers_market\send_otp.php on line 206
+[28-Mar-2026 12:49:05 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramgupta7874@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 12:49:05 Europe/Berlin] OTP generated successfully for user: 8, OTP: 656261
+[28-Mar-2026 12:49:12 Europe/Berlin] 2026-03-28 12:49:12 - PHPMailer SUCCESS: OTP sent to ramgupta7874@gmail.com
+[28-Mar-2026 12:52:02 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => mayurlohar2283@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 12:52:22 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => mayurlohar2283@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 13:10:33 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ram9426233865@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 13:10:33 Europe/Berlin] OTP generated successfully for user: 5, OTP: 255172
+[28-Mar-2026 13:10:39 Europe/Berlin] 2026-03-28 13:10:39 - PHPMailer SUCCESS: OTP sent to ram9426233865@gmail.com
+[28-Mar-2026 13:15:32 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ramgupta7874@gmail.com
+    [type] => email
+)
+
+[28-Mar-2026 13:15:32 Europe/Berlin] OTP generated successfully for user: 8, OTP: 159760
+[28-Mar-2026 13:15:38 Europe/Berlin] 2026-03-28 13:15:38 - PHPMailer SUCCESS: OTP sent to ramgupta7874@gmail.com
+[29-Mar-2026 08:41:19 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ravikute42@gmail.com
+    [type] => email
+)
+
+[29-Mar-2026 08:41:19 Europe/Berlin] OTP generated successfully for user: 15, OTP: 323129
+[29-Mar-2026 08:41:30 Europe/Berlin] 2026-03-29 08:41:30 - PHPMailer SUCCESS: OTP sent to ravikute42@gmail.com
+[02-Apr-2026 06:51:59 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ram9426233865@gmail.com
+    [type] => email
+)
+
+[02-Apr-2026 06:51:59 Europe/Berlin] OTP generated successfully for user: 5, OTP: 082931
+[02-Apr-2026 06:52:07 Europe/Berlin] 2026-04-02 06:52:07 - PHPMailer SUCCESS: OTP sent to ram9426233865@gmail.com
+[03-Apr-2026 20:36:29 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => ram9426233865@gmail.com
+    [type] => email
+)
+
+[03-Apr-2026 20:36:29 Europe/Berlin] OTP generated successfully for user: 5, OTP: 506975
+[03-Apr-2026 20:36:34 Europe/Berlin] 2026-04-03 20:36:34 - PHPMailer SUCCESS: OTP sent to ram9426233865@gmail.com
+[17-Apr-2026 12:11:36 Europe/Berlin] send_otp.php - Received input: Array
+(
+    [identifier] => rustichaven015@gmail.com
+    [type] => email
+)
+
+[17-Apr-2026 12:11:36 Europe/Berlin] OTP generated successfully for user: 51, OTP: 194110
+[17-Apr-2026 12:11:41 Europe/Berlin] 2026-04-17 12:11:41 - PHPMailer SUCCESS: OTP sent to rustichaven015@gmail.com
